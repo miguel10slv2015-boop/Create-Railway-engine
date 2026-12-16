@@ -11,7 +11,7 @@ set(MOD_ID "create_railway" CACHE STRING "LeviLauncher mod package directory nam
 set(MOD_NAME "Create: Railway" CACHE STRING "LeviLauncher mod display name")
 set(MOD_AUTHOR "MGX01" CACHE STRING "LeviLauncher mod author")
 set(MOD_VERSION "0.0.1" CACHE STRING "LeviLauncher mod version")
-set(MOD_LIBRARY_NAME "clange_me" CACHE STRING "Native library name without lib prefix or .so suffix")
+set(MOD_LIBRARY_NAME "cmelbr" CACHE STRING "Native library name without lib prefix or .so suffix")
 set(MOD_MINECRAFT_VERSIONS "[\"1.26.*\"]" CACHE STRING "Raw JSON array for manifest minecraft_versions")
 set(MOD_ICON "create_railway_icon.png" CACHE STRING "Optional package-relative icon path, such as icon.png")
 
